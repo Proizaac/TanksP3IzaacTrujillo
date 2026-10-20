@@ -90,6 +90,26 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_MaxDamage
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_ShotCooldown
+      value: 1.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_ExplosionForce
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_MaxLaunchForce
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_ExplosionRadius
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 775573942299590306, guid: f9264744e0574f143a21097884955e98, type: 3}
       propertyPath: m_Size.x
       value: 2.2413135
@@ -153,6 +173,18 @@ PrefabInstance:
     - target: {fileID: 1656163924933620643, guid: f9264744e0574f143a21097884955e98, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816064817902811530, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_StartingHealth
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831352722595544877, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_Speed
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831352722595544877, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_TurnSpeed
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 3831352722595544877, guid: f9264744e0574f143a21097884955e98, type: 3}
       propertyPath: m_PlayerNumber

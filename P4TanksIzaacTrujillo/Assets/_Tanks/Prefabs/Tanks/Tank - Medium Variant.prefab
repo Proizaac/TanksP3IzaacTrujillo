@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 365860928640568331, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_MaxLaunchForce
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 1656163924933620643, guid: f9264744e0574f143a21097884955e98, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.32429898
@@ -54,6 +58,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1656163924933620643, guid: f9264744e0574f143a21097884955e98, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831352722595544877, guid: f9264744e0574f143a21097884955e98, type: 3}
+      propertyPath: m_IsComputerControlled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4261183378646540349, guid: f9264744e0574f143a21097884955e98, type: 3}
